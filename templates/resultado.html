@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Resultado</h2>
+{% if mensaje is iterable and not mensaje|string %}
+    <ul>
+    {% for item in mensaje %}
+        <li>{{ item }}</li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>{{ mensaje }}</p>
+{% endif %}
+<a href="/">⬅ Volver al inicio</a>
+{% endblock %}
